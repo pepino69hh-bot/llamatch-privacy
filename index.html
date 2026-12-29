@@ -8,7 +8,7 @@
 <h2>Playing with a friend</h2>
 <p>When you create or join a room, the two phones have to find each other. Only then the game uses the internet:</p>
 <ul>
-<li>The public PeerJS service (0.peerjs.com) receives the name of the room, which is made from your name in the game, a random number and your IP address. It uses them to connect the two phones. The game leaves the service a few seconds after the phones are connected.</li>
+<li>The public PeerJS service (0.peerjs.com) receives a room number, which is calculated from the room password, a random number and your IP address. In versions 1.0.1 and 1.0.2 the room number was made from your name in the game. The service uses this data to connect the two phones. The game leaves the service a few seconds after the phones are connected.</li>
 <li>A public Google server (stun.l.google.com) receives your IP address and tells the phone how it is seen from the internet.</li>
 <li>Your friend's phone receives, directly and encrypted, your name in the game, cups, animal and outfit, a random player number, your moves and the ready-made phrases you tap. As with any direct connection, it also learns your IP address.</li>
 </ul>
